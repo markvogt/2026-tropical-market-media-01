@@ -14,3 +14,4 @@ To use one in a post, copy it into `posts/<week>/` or point the plan at `library
 
 - `library/dishes/`: home-cooked African dishes (batch 1, 2026-11-23). Captions frame them as
   "cooked with ingredients from the store", never as food the store sells ready-made.
+- `library/holiday-meals/`: Christmas 2019 home buffet and ham dishes (batch 2). Good for holiday posts ("stock up for your holiday table").
