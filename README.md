@@ -19,3 +19,7 @@ To use a library file in a post, copy it into `posts/<week>/`.
 - `images/dishes/`: home-cooked African dishes (batch 1, 2026-11-23). Captions frame them as
   "cooked with ingredients from the store", never as food the store sells ready-made.
 - `images/holiday-meals/`: Christmas 2019 home buffet and ham dishes (batch 2). Good for holiday posts ("stock up for your holiday table").
+- `images/freezers/`: Judith's freezer and product photos (2026-12-08): smoked fish and hen, goat meat, cow feet and tripe,
+  garden eggs, bitter berries, scotch bonnet peppers, cassava leaves (Simba, Pondu), sweet potato leaves, beef patties.
+  Colour saturation raised 10% on the through-the-glass shots (Mark's request). Handwritten price tags show in some;
+  captions never quote prices.
