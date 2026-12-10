@@ -23,3 +23,4 @@ To use a library file in a post, copy it into `posts/<week>/`.
   garden eggs, bitter berries, scotch bonnet peppers, cassava leaves (Simba, Pondu), sweet potato leaves, beef patties.
   Colour saturation raised 10% on the through-the-glass shots (Mark's request). Handwritten price tags show in some;
   captions never quote prices.
+- `images/head-wraps/`: head-wrap photos. `skylar-head-wrap-01.jpg` = Mark and Judith's daughter Skylar (cleared by Mark 2026-12-10). Clothing/head wraps are a limited selection: "call to ask what's in".
